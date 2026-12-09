@@ -142,6 +142,7 @@ in
       obs-studio
       slack
       telegram-desktop
+      mpv
       dbeaver-bin
       pinta
       zen
