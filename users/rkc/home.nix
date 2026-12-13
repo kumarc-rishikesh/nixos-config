@@ -90,6 +90,7 @@ in
       jq
       localstack
       pwvucontrol
+      texliveFull
     ]
     ++ [
       rustc
@@ -149,6 +150,7 @@ in
       google-chrome
       nixvim
       nautilus
+      texstudio
     ];
 
   programs.home-manager = {
