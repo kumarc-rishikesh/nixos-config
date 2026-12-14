@@ -151,6 +151,7 @@ in
       nixvim
       nautilus
       texstudio
+      syncthing
     ];
 
   programs.home-manager = {
